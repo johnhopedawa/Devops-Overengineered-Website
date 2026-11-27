@@ -143,6 +143,15 @@ const resumeData = {
   projects: [
     {
       name: "johnhopedawa.com",
+      stack: "React, TypeScript, Three.js, GSAP, Vite, Docker, Helm, K3s",
+      details: [
+        "Interactive 3D portfolio where scrolling moves a camera through a particle-based scene",
+        "Built with React, Three.js (React Three Fiber) and GSAP, served as a static Vite build from NGINX",
+        "Multi-arch Docker images built by GitHub Actions and deployed to the same K3s cluster with Helm"
+      ]
+    },
+    {
+      name: "devops.johnhopedawa.com",
       stack: "K3s, Helm, ArgoCD, Traefik, NGINX, Node.js, MongoDB, Prometheus, Grafana",
       details: [
         "Runs on a 3-node bare-metal K3s cluster made from two MQ910 mini PCs and one Raspberry Pi",

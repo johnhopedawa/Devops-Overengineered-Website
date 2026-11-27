@@ -69,8 +69,7 @@ mongodb:
 ingress:
   className: traefik
   hosts:
-    - johnhopedawa.com
-    - www.johnhopedawa.com
+    - devops.johnhopedawa.com
   tlsSecret: cloudflare-origin-cert
   annotations:
     traefik.ingress.kubernetes.io/router.entrypoints: web,websecure

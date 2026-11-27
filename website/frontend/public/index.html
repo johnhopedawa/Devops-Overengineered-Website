@@ -686,7 +686,7 @@ Release:   overengineered</pre></div>
   ↓ Argo CD detects repo change → OutOfSync
   ↓ Manual sync applies Helm-rendered manifests
   ↓ k3s rolls out new pods
-  ↓ johnhopedawa.com serves updated site</pre></div>
+  ↓ devops.johnhopedawa.com serves updated site</pre></div>
             </div>
             <div class="tech-modal-section">
               <h3>CI vs CD: Why Both?</h3>
@@ -795,7 +795,7 @@ Release:   overengineered</pre></div>
               <h3>API Endpoints</h3>
               <p><strong>GET /</strong> - Visual dashboard with deployment information</p>
               <p><strong>GET /api/health</strong> - JSON health check endpoint</p>
-              <div class="tech-modal-code"><pre>curl https://johnhopedawa.com/api/gcp-health/api/health</pre></div>
+              <div class="tech-modal-code"><pre>curl https://devops.johnhopedawa.com/api/gcp-health/api/health</pre></div>
               <p><strong>Example Response:</strong></p>
               <div class="tech-modal-code"><pre>{
   "status": "ok",
@@ -1140,7 +1140,7 @@ Response</pre></div>
               <h3>API Endpoints</h3>
               <p><strong>GET /</strong> - Visual dashboard with Terraform configuration details</p>
               <p><strong>GET /api/health</strong> - JSON health check endpoint</p>
-              <div class="tech-modal-code"><pre>curl https://johnhopedawa.com/api/gcp-health/api/health</pre></div>
+              <div class="tech-modal-code"><pre>curl https://devops.johnhopedawa.com/api/gcp-health/api/health</pre></div>
               <p><strong>Example Response:</strong></p>
               <div class="tech-modal-code"><pre>{
   "status": "ok",
@@ -1228,7 +1228,7 @@ Response</pre></div>
               <p><strong>GET /api/resume</strong></p>
               <p>Returns the complete resume data in JSON format including personal info, skills, experience, and interests.</p>
               <p><strong>Live endpoint:</strong></p>
-              <div class="tech-modal-code"><pre>curl https://johnhopedawa.com/api/resume</pre></div>
+              <div class="tech-modal-code"><pre>curl https://devops.johnhopedawa.com/api/resume</pre></div>
               <p><strong>Local development:</strong></p>
               <div class="tech-modal-code"><pre>curl http://localhost:3000/api/resume</pre></div>
               <p><strong>From within Docker network:</strong></p>
